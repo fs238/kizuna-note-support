@@ -1,0 +1,10 @@
+title: 絆ノート
+description: 家族の記念日・家系図・思い出・持ち物をひとつにまとめる iOS アプリ
+lang: ja
+
+# GitHub Pages に最初から入っているテーマ。Gemfile は要らない。
+theme: jekyll-theme-minimal
+
+# このサイトには公開するページだけを置く。
+exclude:
+  - README.md
